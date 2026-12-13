@@ -1,6 +1,3 @@
-<div align="center">
-
-<img src="codenestbit_github_profile_500x500.png" alt="CodeNestBit logo" width="140" />
 
 # Hi, I'm CodeNestBit 👋
 
